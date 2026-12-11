@@ -9,7 +9,7 @@ dev = [
     # dev tool
     "lefthook==2.3.2",
     # linting and formatting
-    "pyrefly==1.5.2",
+    "pyrefly==1.5.3",
     "ruff==0.15.22",
     "semgrep>=1.161.0",
 ]
